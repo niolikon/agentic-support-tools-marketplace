@@ -1,5 +1,5 @@
 ---
-name: ea-refine-a-work-item
+name: refine-a-work-item
 description: Refine a Jira work item, GitHub Issue or GitLab Issue URL into a standalone, evidence-grounded implementation and verification plan. Use for explicit refinement requests. Operates read-only and returns inline Markdown.
 ---
 

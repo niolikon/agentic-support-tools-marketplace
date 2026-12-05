@@ -1,6 +1,6 @@
 # Third-party notices
 
-Engineering Assist adapts original Refine and Review material by Simone Andrea Muscas. The original license follows.
+LETS adapts original Refine and Review material by Simone Andrea Muscas. The original license follows.
 
 MIT License
 

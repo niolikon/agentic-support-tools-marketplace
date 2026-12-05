@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title description">
+  <title id="title">LETS: Lean Engineering Tool Suite</title>
+  <desc id="description">Let's build better software. Agentic Support Tools.</desc>
+  <defs>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 3.5h4" stroke="#88F7A5" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="278" rx="15" fill="#101A14" stroke="#3B654A" stroke-width="2"/>
+  <rect x="2" y="2" width="956" height="276" rx="14" fill="url(#scanlines)"/>
+  <path d="M48 211h864" stroke="#3B654A"/>
+  <g fill="#88F7A5" font-family="Consolas, Menlo, monospace">
+    <text x="48" y="107" font-size="76" font-weight="700">LETS:</text>
+    <text x="50" y="153" font-size="42" font-weight="700">LEAN ENGINEERING TOOL SUITE</text>
+    <text x="50" y="195" font-size="39">Let's build better software.</text>
+    <text x="50" y="254" font-size="39">Agentic Support Tools</text>
+  </g>
+</svg>

@@ -2,10 +2,10 @@
   "name": "niolikon-agentic-support-tools",
   "plugins": [
     {
-      "name": "engineering-assist",
+      "name": "lets",
       "source": {
         "source": "local",
-        "path": "./plugins/engineering-assist"
+        "path": "./plugins/lets"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -13,7 +13,7 @@
       },
       "category": "Developer Tools",
       "interface": {
-        "displayName": "Engineering Assist"
+        "displayName": "LETS"
       }
     }
   ]

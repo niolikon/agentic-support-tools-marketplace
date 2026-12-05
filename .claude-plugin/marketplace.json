@@ -5,8 +5,8 @@
   },
   "plugins": [
     {
-      "name": "engineering-assist",
-      "source": "./plugins/engineering-assist"
+      "name": "lets",
+      "source": "./plugins/lets"
     }
   ]
 }
