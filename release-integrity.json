@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "marketplace": "niolikon-agentic-support-tools",
+  "plugins": {
+    "engineering-assist": {
+      "version": "0.1.0",
+      "payloadSha256": "4097879371069d53c7146999b29874e2c68a7e76964633320c6e0895329f7c35"
+    }
+  },
+  "versionHistory": {
+    "engineering-assist": {
+      "0.1.0": "4097879371069d53c7146999b29874e2c68a7e76964633320c6e0895329f7c35"
+    }
+  },
+  "files": {
+    ".agents/plugins/marketplace.json": "f1665b9bf42fa8f6bc259966832286eea531cb5a871dd6b9d1c82d125332d19b",
+    ".claude-plugin/marketplace.json": "aedca5e4b6fa2045e134d1652f1b49956428a05fb13b9576dafaf7e07c79de86",
+    ".gitattributes": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+    "LICENSE": "60bb8e966063b71ec2cdad455ce921164645b656af0b0767acab8398037699f8",
+    "README.md": "4efbcdc4165f1dafe900df4504354e1af4e05331a9df770b6a5b43d163e4114d",
+    "RELEASE_NOTES.md": "b04ba853d701a621efd797978ef0b7a89a54dbdc1f1627a78af09089e61bbd83",
+    "plugins/engineering-assist/.claude-plugin/plugin.json": "26a8699bd10444963f52e6521eadb28d4cd0e66e8fb16b25dee416aba98461bf",
+    "plugins/engineering-assist/CHANGELOG.md": "65fa1ad2c42381bafc0aff8ea7c8fbe19b1395a12f057ad8d3b5b980af5927c1",
+    "plugins/engineering-assist/LICENSE": "60bb8e966063b71ec2cdad455ce921164645b656af0b0767acab8398037699f8",
+    "plugins/engineering-assist/README.md": "aaee19cc6c630cf59911d4a270336ed7895a0bade9807125ee7c081b44d377f7",
+    "plugins/engineering-assist/THIRD_PARTY_NOTICES.md": "0021aa0f6005388eaebc5c4e08d2cdb07d4b6f888b90e93f5191e3da40316d98",
+    "plugins/engineering-assist/plugin.json": "c50461f6275f6ab800510c4e0e66d51f9f398fd89a7f20abdad336b17d7262b8",
+    "plugins/engineering-assist/resources/host-workspace.md": "10b79e3ba1ca0393f4413c33bdc23eb8dd00b5a500db8b8d83a40099caedb44a",
+    "plugins/engineering-assist/resources/mcp-capability.md": "2bf06538462d8ebec77b2978580e290c89d854c17d14461747d5fd18618ecf5c",
+    "plugins/engineering-assist/skills/ea-refine-a-work-item/SKILL.md": "73263ae6de18bdb8aada3a41cc472194f95551bf6fac568ffc39d00a9de55cd2",
+    "plugins/engineering-assist/skills/ea-refine-a-work-item/references/refinement-artifact.md": "6cecf692c08328ade58a942e0bf0c04b5b5487fbd46bade1bd297afcb80cfc30",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/BatchReport.cs": "d3c82f75057a9b28186afd71b09bf9ad2396836a40cfb4d7e8c52ef556646f22",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/RENDERING.md": "81162727747a7106602b66e0c192a15b672675b43af1b1e32ed3121fde99f66c",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/ReviewBatch.cs": "8a5ee6f8b2c9e6d28d9b2dc31a38e76544fa1474881eaa6847e5e366c9fe8b5d",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/ReviewRendering.cs": "325a6b7be9d89ffab17a2987b022b5df956050b42e82cbc2e6af5d0fb08fc2ed",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/ReviewValidation.cs": "cbb9a04a2b79d52dc0cc460ce4beb44070330dfc2db137b0616ef661576d161f",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/SKILL.md": "af75294b07da3c337706fbf6a4eee5b6f9d3b7209fef351101ec4d7cba47992f",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/SinglePrReview.cs": "0e41dca7ffb886693a91f6f9c763ea0fc69d2b75bc62e102f05b5222b737716d",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/invoke-single-pr-review.ps1": "ddfd42379e3eedafa10be648b5a362c0856729cd823f9ecd425b4faa0a28e412",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/manifest.schema.json": "3f858ccc87a92930bd465306fa7bb4f764bbf5262c1b42354c0a7b1a79c0e2ad",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/references/authorization.md": "16d8e180d3c9ec2657fadb29d2f54f50feb87083464de88fb5d7f66cbdf7c957",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/references/batch.md": "8a96c0472159b8f630c313d3a51af63272bb2c5795e4a4791ecb7fa1ba0fdf47",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/references/review-storage.md": "70d1d4f0682c91e1f94e12f65661c36e35fa8f6a0d07fab27017677754e3c0cd",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/references/review.md": "59af9fafc4d34ba532cacc05ad5ab44ffd1617bb937438049e7dff710a256da9",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/render-review.ps1": "e46ed5a34aff65afece3b703b4e4d33a9872535affd07b0386bd9905545676bd",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/review-batch.ps1": "6f49b555d025da938a9ecf7d24e0b4ed004b95b57d3029dd7b87e6067f20ce17",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/review.schema.json": "24e2d6a9d3c60053f1cc2b25028124a22609b238d931d008a82b911a8391ba8d",
+    "plugins/engineering-assist/skills/ea-review-pull-requests-against-work-items/validate-review.ps1": "f04378dcb6cf94c9420f860cb2f17385ec352c7ba20aee1acb9c0bc55352c07f"
+  }
+}

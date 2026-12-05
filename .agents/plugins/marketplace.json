@@ -1,0 +1,20 @@
+{
+  "name": "niolikon-agentic-support-tools",
+  "plugins": [
+    {
+      "name": "engineering-assist",
+      "source": {
+        "source": "local",
+        "path": "./plugins/engineering-assist"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools",
+      "interface": {
+        "displayName": "Engineering Assist"
+      }
+    }
+  ]
+}

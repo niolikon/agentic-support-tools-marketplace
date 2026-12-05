@@ -1,0 +1,10 @@
+{
+  "name": "engineering-assist",
+  "description": "Tools for software engineering workflows.",
+  "version": "0.1.0",
+  "displayName": "Engineering Assist",
+  "author": {
+    "name": "niolikon"
+  },
+  "repository": "https://github.com/niolikon/agentic-support-tools-marketplace"
+}

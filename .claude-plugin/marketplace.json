@@ -1,0 +1,12 @@
+{
+  "name": "niolikon-agentic-support-tools",
+  "owner": {
+    "name": "niolikon"
+  },
+  "plugins": [
+    {
+      "name": "engineering-assist",
+      "source": "./plugins/engineering-assist"
+    }
+  ]
+}
