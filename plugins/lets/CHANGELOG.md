@@ -1,5 +1,10 @@
 # LETS changelog
 
+## 0.3.0
+
+- Add source-only .NET execution for the Windows Review batch alongside authorized PowerShell.
+- Clarify that Refine uses authorized native reads without a compiled or PowerShell dependency.
+
 ## 0.2.0
 
 - Introduce LETS (Lean Engineering Tool Suite) with the native `lets` namespace.

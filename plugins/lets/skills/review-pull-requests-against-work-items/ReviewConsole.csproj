@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework Condition="'$(ReviewSdkMajor)' == '10'">net10.0</TargetFramework>
+    <TargetFramework Condition="'$(ReviewSdkMajor)' == '8'">net8.0</TargetFramework>
+    <TargetFramework Condition="'$(TargetFramework)' == ''">net10.0</TargetFramework>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <SelfContained>false</SelfContained>
+    <UseAppHost>false</UseAppHost>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <EnableTargetingPackDownload>false</EnableTargetingPackDownload>
+    <EnableRuntimePackDownload>false</EnableRuntimePackDownload>
+    <DisableTransitiveFrameworkReferenceDownloads>true</DisableTransitiveFrameworkReferenceDownloads>
+    <LangVersion>12.0</LangVersion>
+    <DebugType>none</DebugType>
+    <Version>$(ReviewPluginVersion)</Version>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+    <EnableSourceLink>false</EnableSourceLink>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreConfigFile>$(MSBuildProjectDirectory)/ReviewNuGet.Config</RestoreConfigFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="ReviewConsole.cs;ReviewValidation.cs;ReviewRendering.cs;ReviewBatch.cs;BatchReport.cs" />
+  </ItemGroup>
+  <Target Name="VerifyReviewSdk" BeforeTargets="PrepareForBuild">
+    <Error Condition="'$(ReviewPluginVersion)' == ''" Text="LETS_BUILD_VERSION Supply the installed LETS version." />
+    <Error Condition="'$(NETCoreSdkVersion)' == '' Or '$(NETCoreSdkVersion)' != '$(ReviewSdkVersion)' Or !$([System.String]::Copy('$(NETCoreSdkVersion)').StartsWith('$(ReviewSdkMajor).'))"
+           Text="LETS_BUILD_SDK Select a matching installed .NET 10 or .NET 8 SDK." />
+  </Target>
+</Project>

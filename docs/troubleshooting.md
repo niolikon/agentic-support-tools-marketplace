@@ -14,4 +14,4 @@ Check the HTTPS URL, authorize an existing read-only integration in the active r
 
 ## Review cannot run or save a report
 
-Check that an authorized [Windows PowerShell host](compatibility.md) is available under your runtime policy. If execution was denied, resolve the policy issue with the person who manages that environment. To save JSON and HTML, explicitly authorize an exact existing output directory that the host allows the skill to write to. The batch must be complete to save the pair.
+Check your [Review toolchain](compatibility.md#review-toolchains) and the permitted input channel. With .NET, check for the SDK, matching reference pack and runtime, and an approved local build root. A runtime alone cannot compile Review. If the build receipt cannot be verified, keep the artifacts out of use and ask the workspace administrator to resolve the build directory issue. If the host denies compilation, execution or a write, respect that decision and consult the environment administrator. To save JSON and HTML, explicitly authorize an exact existing output directory that the host allows the skill to write to. The batch must be complete to save the pair.

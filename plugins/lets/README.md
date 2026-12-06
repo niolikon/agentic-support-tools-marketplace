@@ -30,15 +30,11 @@ Give the skill a Bitbucket pull request URL and the URL of the Jira work item it
 
 LETS checks each explicit association against the available requirements, diffs, revision-bound source context and test evidence. The report shows implemented coverage, findings with traceable citations and gaps where the evidence is incomplete. Text is shown inline. Request HTML for a navigable report, or explicitly authorize an existing output directory to save the JSON and HTML for a complete review. [Batch review contract](skills/review-pull-requests-against-work-items/references/batch.md)
 
-## See LETS in action
-
-The [synthetic TaskBoard demonstration](../../examples/synthetic-taskboard/README.md) follows one work item through Refine and Review of two related pull requests. Browse the conversation, the plan with its open decisions, and the incomplete Review report with its evidence gaps and rendered preview.
-
 ## Requirements and compatibility
 
 Use a supported Codex CLI or Claude Code version and configure authorized read-only integrations in the same runtime. Refine uses Jira, GitHub Issues or GitLab Issues. Review uses Bitbucket pull requests and Jira work items. The plugin uses your runtime's existing provider access.
 
-Review requires Windows and either Windows PowerShell 5.1 Desktop or PowerShell 7 on Windows. Allow the installed Review entry point under your runtime policy and provide an authorized input channel. Use permitted standard input or authorize a specific scratch file and a permitted writer. The offline Review v1 workflow requires Windows PowerShell 5.1 Desktop. Refine requires no PowerShell. See the [qualified versions, evidence scope and platform limits](../../docs/compatibility.md).
+Refine requires neither PowerShell nor .NET. On Windows, Batch Review uses an available and authorized PowerShell host or a compatible .NET SDK. The SDK builds the engine locally when needed. LETS ships no precompiled binaries. See [toolchain setup, evidence scope and platform limits](../../docs/compatibility.md).
 
 ## License
 
