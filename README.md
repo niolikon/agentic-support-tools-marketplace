@@ -6,11 +6,11 @@ Agentic Support Tools is a collection of plugins for software engineering in Cod
 
 | Plugin | What it does |
 | --- | --- |
-| [LETS](plugins/lets/README.md) | Refine work items into implementation plans and review pull requests against their requirements. |
+| [LETS](plugins/lets/README.md) | Clarify requirements, review pull requests and export shareable HTML reports. |
 
 ## Let's install
 
-Use the commands for your client to install LETS from the current stable Marketplace catalog. If you have Engineering Assist v0.1.0, see the [migration guide](docs/installation.md#migrate-from-engineering-assist-v010).
+Use the commands for your client to install LETS from the stable Marketplace catalog. For a selected catalog or local snapshot, follow the [installation guide](docs/installation.md). If you have Engineering Assist v0.1.0, see the [migration guide](docs/installation.md#migrate-from-engineering-assist-v010).
 
 ### Codex
 
@@ -26,7 +26,13 @@ claude plugin marketplace add niolikon/agentic-support-tools-marketplace
 claude plugin install lets@niolikon-agentic-support-tools
 ~~~
 
-Open a new session and try [Refine or Review](plugins/lets/README.md#getting-started).
+Open a new session and choose a [LETS skill](plugins/lets/README.md#getting-started).
+
+- [Let's refine](plugins/lets/README.md#lets-refine) — Clarify requirements before implementation.
+- [Let's review](plugins/lets/README.md#lets-review) — Find issues and suggest focused, practical solutions.
+- [Let's export](plugins/lets/README.md#lets-export) — Turn your findings into a shareable HTML report.
+
+**Let's build better software.**
 
 ## Update
 

@@ -29,11 +29,11 @@ claude plugin marketplace add "${catalogUri}#${catalogRef}" --scope user --json
 claude plugin install lets@niolikon-agentic-support-tools --scope user --json
 ~~~
 
-Open a new session. Check the plugin version and confirm the Refine and Review selectors appear. Both clients keep using the selected ref when you refresh a pinned registration. To change versions, follow [the snapshot replacement procedure](#update-or-roll-back-a-pinned-or-local-installation).
+Open a new session. Check the plugin version and confirm the Refine, Review and Export selectors appear for LETS v0.4.0. Both clients keep using the selected ref when you refresh a pinned registration. To change versions, follow [the snapshot replacement procedure](#update-or-roll-back-a-pinned-or-local-installation).
 
 ## Install from a local snapshot
 
-Verify the archive and unpack it to a new directory. Select the snapshot root, which contains `.agents/plugins/marketplace.json` and `.claude-plugin/marketplace.json`. Keep the directory available to the runtime. These commands install the plugin files without contacting the Marketplace. Running a skill still requires the host runtime and access to your configured integrations.
+Verify the archive and unpack it to a new directory. Use either the full `agentic-support-tools-vX.Y.Z.zip` snapshot or the individual `lets-vX.Y.Z.zip` package. Both provide an extracted catalog root containing `.agents/plugins/marketplace.json` and `.claude-plugin/marketplace.json`. Use the directory as the source for these commands and keep it available to the runtime. The two catalogs share an identifier. Use the pinned or local replacement procedure when switching sources in the same profile.
 
 ~~~powershell
 $snapshot = Read-Host 'Absolute path to the verified snapshot root'
@@ -139,7 +139,7 @@ claude plugin marketplace remove niolikon-agentic-support-tools --scope user --j
 Compare the archive SHA-256 with the checksum in the trusted release record before unpacking it.
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath 'marketplace.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath 'ARCHIVE.zip'
 ~~~
 
-After extraction, compare every file's SHA-256 with the `files` entries in `release-integrity.json`. Check for extra files in addition to the manifest itself. The hashes verify the bytes against the trusted archive checksum. See the [release notes](../RELEASE_NOTES.md).
+After extraction, compare every file's SHA-256 with the `files` entries in `release-integrity.json` for the Marketplace snapshot or `component-integrity.json` for the individual LETS package. Check for extra files in addition to the manifest itself. The two manifests carry the same LETS payload SHA-256. See the [release notes](../RELEASE_NOTES.md).

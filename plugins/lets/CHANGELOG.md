@@ -1,5 +1,13 @@
 # LETS changelog
 
+## 0.4.0
+
+- Refine accepts ordinary Jira URL aliases and produces a standalone Markdown plan.
+- Review examines pull requests progressively and suggests proportionate resolutions grounded in evidence.
+- Refine and Review use host-native capabilities without a LETS runner. Both can save an authorized Markdown copy.
+- Export saves an existing review as a standalone static HTML report on request.
+- Release archives include a full Marketplace snapshot and a standalone LETS catalog with the same plugin payload.
+
 ## 0.3.0
 
 - Add source-only .NET execution for the Windows Review batch alongside authorized PowerShell.

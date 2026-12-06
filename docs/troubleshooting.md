@@ -12,6 +12,10 @@ If you used the quick start, run the [native update commands](../README.md#updat
 
 Check the HTTPS URL, authorize an existing read-only integration in the active runtime, and confirm the integration has permission to read that exact resource. Review also needs each PR to be explicitly associated with a Jira work item. The report distinguishes unavailable sources, permission denials and incomplete evidence. See [integration requirements](compatibility.md#integrations-and-scope).
 
-## Review cannot run or save a report
+## The review is partial or a copy cannot be saved
 
-Check your [Review toolchain](compatibility.md#review-toolchains) and the permitted input channel. With .NET, check for the SDK, matching reference pack and runtime, and an approved local build root. A runtime alone cannot compile Review. If the build receipt cannot be verified, keep the artifacts out of use and ask the workspace administrator to resolve the build directory issue. If the host denies compilation, execution or a write, respect that decision and consult the environment administrator. To save JSON and HTML, explicitly authorize an exact existing output directory that the host allows the skill to write to. The batch must be complete to save the pair.
+Check the limitations in the Markdown for missing pages, patches, revision bindings or analysis gaps, and verify that the bound integration exposes the required read capability. Review keeps verified partial evidence in the conversation. To retain a Markdown copy, use an authorized destination and follow [Artifact Management](../plugins/lets/resources/artifact-management.md).
+
+## Export cannot create the HTML report
+
+Identify the review to export and use a fresh filename in an authorized destination. If the host denies the write, use an expressly permitted destination. Export preserves the original review and reports any missing output verification.

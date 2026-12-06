@@ -1,5 +1,13 @@
 # Release notes
 
+## lets 0.4.0
+
+- Refine accepts ordinary Jira URL aliases and produces a standalone Markdown plan.
+- Review examines pull requests progressively and suggests proportionate resolutions grounded in evidence.
+- Review returns standalone Markdown. Refine and Review can retain an authorized copy and clean up their temporary working files when the host permits it.
+- Export turns an existing review into a standalone HTML report with its findings, suggested fixes and limitations intact.
+- LETS uses host-native capabilities and ships without an executable engine. The [individual LETS package and Marketplace snapshot](docs/installation.md#install-from-a-local-snapshot) carry the same plugin payload.
+
 ## lets 0.3.0
 
 - Add source-only .NET execution for the Windows Review batch alongside authorized PowerShell.
