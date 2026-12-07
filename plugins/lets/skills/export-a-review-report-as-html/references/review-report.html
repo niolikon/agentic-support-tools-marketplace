@@ -18,8 +18,9 @@
     }
     body { margin: 0; overflow-wrap: anywhere; }
     a { color: #084d85; text-decoration-thickness: .09em; text-underline-offset: .15em; }
-    a:focus-visible, [tabindex]:focus-visible { outline: 3px solid #884600; outline-offset: 3px; }
+    a:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 3px solid #884600; outline-offset: 3px; }
     :target { scroll-margin-block: 1rem; }
+    summary:target { background: #e7f2fa; }
     .skip { position: absolute; inset: .5rem auto auto .5rem; transform: translateY(-200%); padding: .5rem; background: var(--paper); }
     .skip:focus { transform: none; }
     .masthead { color: white; background: #142b43; border-block-end: .3rem solid #318478; }
@@ -28,11 +29,17 @@
     h1, h2, h3, h4 { line-height: 1.25; }
     h1 { font-size: clamp(1.75rem, 4vw, 2.8rem); margin: .35rem 0 .75rem; }
     h2 { margin-block-start: 0; }
-    nav, section { margin-block-end: 1.25rem; padding: clamp(1rem, 3vw, 1.75rem); background: var(--paper); border: 1px solid var(--line); border-radius: .65rem; }
+    nav, section, details { margin-block-end: 1.25rem; padding: clamp(1rem, 3vw, 1.75rem); background: var(--paper); border: 1px solid var(--line); border-radius: .65rem; }
     nav ul { padding-inline-start: 1.4rem; }
-    article + article { border-block-start: 1px solid var(--line); margin-block-start: 1.5rem; padding-block-start: .5rem; }
-    .resolution { border-inline-start: .25rem solid var(--accent); background: #ebf7f3; padding: .75rem 1rem; margin-block: 1rem; }
-    .resolution > :first-child { margin-block-start: 0; }
+    summary { cursor: pointer; }
+    summary > :is(h2, h3) { display: inline; }
+    details[open] > summary { margin-block-end: .75rem; }
+    details details { padding: .75rem 1rem; margin-block: .75rem 0; }
+    .print-note { font-size: .9rem; }
+    .resolution, .accepted, .recommendation { padding: .75rem 1rem; margin-block: 1rem; }
+    .resolution, .accepted { border-inline-start: .25rem solid var(--accent); background: #ebf7f3; }
+    .recommendation { border-inline-start: .25rem solid #806232; background: #f8f2e7; }
+    :is(.resolution, .accepted, .recommendation) > :first-child { margin-block-start: 0; }
     code { font: .9em/1.55 ui-monospace, Consolas, monospace; background: #edf2f8; padding: .1em .2em; }
     pre { overflow: auto; background: #edf2f8; border: 1px solid var(--line); padding: .75rem 1rem; }
     pre code { padding: 0; }
@@ -43,12 +50,14 @@
     blockquote { margin-inline: 0; padding-inline-start: 1rem; border-inline-start: .2rem solid var(--line); }
     @media print {
       :root { background: white; }
-      .skip { display: none; }
+      .skip, .print-note { display: none; }
       .wrapper { max-inline-size: none; padding-inline: 0; }
       .masthead, .brand { color: #17243b; background: white; }
       pre { white-space: pre-wrap; overflow-wrap: anywhere; }
       .table-scroll { overflow: visible; }
-      h2, h3, h4 { break-after: avoid; }
+      h2, h3, h4, summary { break-after: avoid; }
+      details { border-color: #777; }
+      thead { display: table-header-group; }
     }
   </style>
 </head>
@@ -60,14 +69,53 @@
       <h1><!-- REVIEW_TITLE --></h1>
     </div>
   </header>
-  <div class="wrapper">
+  <main class="wrapper" id="review" tabindex="-1">
+    <section aria-labelledby="report-summary">
+      <h2 id="report-summary">Review summary</h2>
+      <!-- REVIEW_SUMMARY -->
+    </section>
     <nav aria-labelledby="contents">
       <h2 id="contents">Contents</h2>
       <!-- REVIEW_NAVIGATION -->
     </nav>
-    <main id="review" tabindex="-1">
-      <!-- REVIEW_BODY -->
-    </main>
-  </div>
+    <p class="print-note">Before printing, open the sections and entries you want included, then check the print preview.</p>
+    <details id="detailed-review-scope">
+      <summary><h2>Detailed review scope</h2></summary>
+      <!-- DETAILED_REVIEW_SCOPE -->
+    </details>
+    <details id="requirements-coverage">
+      <summary><h2>Requirements coverage</h2></summary>
+      <!-- REQUIREMENTS_COVERAGE -->
+    </details>
+    <details id="engineering-assessment">
+      <summary><h2>Engineering assessment</h2></summary>
+      <!-- ENGINEERING_ASSESSMENT -->
+    </details>
+    <details id="findings">
+      <summary><h2>Findings</h2></summary>
+      <!-- FINDINGS -->
+    </details>
+    <details id="testing-assessment">
+      <summary><h2>Testing assessment</h2></summary>
+      <!-- TESTING_ASSESSMENT -->
+    </details>
+    <details id="recommendations">
+      <summary><h2>Recommendations</h2></summary>
+      <!-- RECOMMENDATIONS -->
+    </details>
+    <details id="evidence">
+      <summary><h2>Evidence</h2></summary>
+      <!-- EVIDENCE -->
+    </details>
+    <details id="assumptions">
+      <summary><h2>Assumptions</h2></summary>
+      <!-- ASSUMPTIONS -->
+    </details>
+    <details id="review-limitations">
+      <summary><h2>Review limitations</h2></summary>
+      <!-- REVIEW_LIMITATIONS -->
+    </details>
+    <!-- REVIEW_BODY -->
+  </main>
 </body>
 </html>

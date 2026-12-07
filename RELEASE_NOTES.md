@@ -1,5 +1,12 @@
 # Release notes
 
+## lets 0.5.0
+
+- Refine uses atomic Actionable Questions, stable decision and solution IDs, and a standalone plan reconciled with accepted decisions.
+- Refine and Review focus chat on decisions or findings while preserving supporting detail in complete Markdown.
+- Export either analysis on request as a passive, standalone HTML snapshot. Both reports have visible summaries, internal navigation and expandable details.
+- The individual LETS package and the Marketplace snapshot carry the same plugin payload.
+
 ## lets 0.4.0
 
 - Refine accepts ordinary Jira URL aliases and produces a standalone Markdown plan.

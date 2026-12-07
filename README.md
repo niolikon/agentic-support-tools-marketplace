@@ -28,9 +28,15 @@ claude plugin install lets@niolikon-agentic-support-tools
 
 Open a new session and choose a [LETS skill](plugins/lets/README.md#getting-started).
 
-- [Let's refine](plugins/lets/README.md#lets-refine) — Clarify requirements before implementation.
-- [Let's review](plugins/lets/README.md#lets-review) — Find issues and suggest focused, practical solutions.
-- [Let's export](plugins/lets/README.md#lets-export) — Turn your findings into a shareable HTML report.
+### Let's refine
+
+Clarify requirements, ask meaningful questions and make informed technical decisions. Use [Refine a work item or Export a refinement report as HTML](plugins/lets/README.md#lets-refine).
+
+### Let's review
+
+Find issues and suggest focused, practical solutions. Use [Review pull requests against work items or Export a review report as HTML](plugins/lets/README.md#lets-review).
+
+LETS focuses the chat on decisions and findings. Keep a complete Markdown record when useful, ask for more detail by ID, or export the available snapshot on request. The reports use expandable sections and run locally in a browser. LETS requires no compiler or bundled executable.
 
 **Let's build better software.**
 

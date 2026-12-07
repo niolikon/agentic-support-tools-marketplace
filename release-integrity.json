@@ -3,8 +3,8 @@
   "marketplace": "niolikon-agentic-support-tools",
   "plugins": {
     "lets": {
-      "version": "0.4.0",
-      "payloadSha256": "c2d9c8f900e4c74cf5b31d827e8f566199676eb8846e4821bc8fa08a92ec3163"
+      "version": "0.5.0",
+      "payloadSha256": "31ab6d5ac925e6a3fe65a998b3cd4767421f6f42d8adee6d409c7de2b7aa293f"
     }
   },
   "versionHistory": {
@@ -14,7 +14,8 @@
     "lets": {
       "0.2.0": "e7f9fbed09b42fea05e4974d848679dafa38e79086b8fec787850a232fd76956",
       "0.3.0": "0a52277182161e96c65b9aa21792109c9b93baed1ab08d6bedfe4c2ff0e8dae6",
-      "0.4.0": "c2d9c8f900e4c74cf5b31d827e8f566199676eb8846e4821bc8fa08a92ec3163"
+      "0.4.0": "c2d9c8f900e4c74cf5b31d827e8f566199676eb8846e4821bc8fa08a92ec3163",
+      "0.5.0": "31ab6d5ac925e6a3fe65a998b3cd4767421f6f42d8adee6d409c7de2b7aa293f"
     }
   },
   "files": {
@@ -22,29 +23,34 @@
     ".claude-plugin/marketplace.json": "04737c7779a0d303e9e1e8e08425dc5780956ccf7589082116980d3d38da3d6f",
     ".gitattributes": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
     "LICENSE": "60bb8e966063b71ec2cdad455ce921164645b656af0b0767acab8398037699f8",
-    "README.md": "defa72912d99965fd4dbbd2db21871958cf239b13abfca8066fcb87cc3ffa4b1",
-    "RELEASE_NOTES.md": "216dffa82990b053a44196afb8bbc86ad25e866d0d75c080734ab1215c04dd9d",
+    "README.md": "5a49cefcd56ea378d04761da2387922da83afc04ac23aba8056f35305cd4929a",
+    "RELEASE_NOTES.md": "86d639e9210f9c3ad1e61a696c6adecea1a8277058dfa3f16f446158512b7c1e",
     "docs/assets/lets-banner.svg": "a8f3e1d4f3fa8de3ed301b748fd3190a07d3357380e81090d25cb75fae5ae904",
-    "docs/compatibility.md": "1d70119ef7d19002fc6d848337a6e8c9996c740cebffefb23ad9de290b818d7d",
-    "docs/installation.md": "fa1d420f311bcab0e5b1ca02da257c341b8abb7814d2096104d558c952fb85b9",
-    "docs/troubleshooting.md": "d4d3125d8602b71aef50116a84f592c48c053be49a60fb423f4d44b3173da022",
-    "plugins/lets/.claude-plugin/plugin.json": "44207e1badc6c5c95f4092113c7b4c1a2c6c10e2a39e21dc6b8d6f75c4152d1a",
-    "plugins/lets/CHANGELOG.md": "bfa82a2d91c1a1fd19a6526e5651cf948ea57d0a1accda04f1d09ad21cc1a13e",
+    "docs/compatibility.md": "abd858b1f9fee86c31ce16e514a549812f96d4ca69aed5d4612dca8814941bec",
+    "docs/installation.md": "837bb026a21b2c2a0c2d1d7af351bdc92adf7863c610daa6deac95132772b45f",
+    "docs/troubleshooting.md": "817d9d1b0fe1e72da57b0fdcd29aa4731df727f3dda96be6ea7dc6a38a9f91ba",
+    "plugins/lets/.claude-plugin/plugin.json": "924a5eb1467639491da57e857c74ba5bf234e5c2d21e621fe74aa00ee98e5e14",
+    "plugins/lets/CHANGELOG.md": "fe13e860e5531a7b97123ef3a1f6c381a8d50f90f7d50640b1ebe762144b4997",
     "plugins/lets/LICENSE": "60bb8e966063b71ec2cdad455ce921164645b656af0b0767acab8398037699f8",
-    "plugins/lets/README.md": "985d9ab4d15fe06d5c78cc1665a4ddad7cf6a42218754fa727ee11513d5d23b4",
+    "plugins/lets/README.md": "6c78b48037b530a65e0a5c5c5a6a9ee20e6a9b91873ef94287346f0eccfa35ed",
     "plugins/lets/THIRD_PARTY_NOTICES.md": "29bb9ad7f2eb3c1ee134e3cde5e21941527ece751c00f9c8891ba55d5c3c3d9f",
-    "plugins/lets/plugin.json": "11219ed338f432af584dd8686ee7efc79378557bd775231b157a23f4ae1b28e9",
-    "plugins/lets/resources/artifact-management.md": "043983b18262b34caadd264eceffdb012d37b3e88c770985435a6381a117ee31",
+    "plugins/lets/plugin.json": "db66129409c7be476b7d630a6f9ebd230b803475770f0735a56a7ea34fd9d8f5",
+    "plugins/lets/resources/analysis-output-conventions.md": "c3968ecf1e82905576f61894f190839b0c9fde9b8d481e0244189267e21f92bb",
+    "plugins/lets/resources/artifact-management.md": "fa3d68520c2c342b2fd22fac274eb7ceb85cc662a7133ce83f3b766992f8d918",
     "plugins/lets/resources/host-workspace.md": "744ef768623522333b714699770c856d9ddd514808442edb233bf38981d70328",
+    "plugins/lets/resources/html-report-conventions.md": "46e1e25fbf806944fca871263ce074bdf20e57558ef6d901fc7653176a5d5b0c",
     "plugins/lets/resources/mcp-capability.md": "af390b850122b3d55068684cce4292e0bedc393e76c13ba1ca8b09d2e675d8e2",
     "plugins/lets/resources/resource-identity.md": "25d1bc8c7dc80c1b15e8d4ac89515242b635fb82ad20e4ae5fd4f454a6bb4b71",
-    "plugins/lets/skills/export-a-review-report-as-html/SKILL.md": "b9836295e4c0ead2240373b3a19916687912fcc2bc4c068b194fcc624e81aa59",
-    "plugins/lets/skills/export-a-review-report-as-html/references/html-rendering.md": "12164b9981760e8511ce25236a10b61458bb2f3202cc3ce2544a4bafac9d702f",
-    "plugins/lets/skills/export-a-review-report-as-html/references/review-report.html": "dc593b5738ca4527f622322ca3d6389d5bb1a40c33bea8ae413005a5e22eedd1",
-    "plugins/lets/skills/refine-a-work-item/SKILL.md": "f74a31feffa8c0d7f6d06e73db7c197f25da857e39ea7583916bcff9608a60b6",
-    "plugins/lets/skills/refine-a-work-item/references/refinement-artifact.md": "c3d2413ce4e04c05da03709083816c3a2f8394db5af38290bbb9c92b774a86c1",
-    "plugins/lets/skills/review-pull-requests-against-work-items/SKILL.md": "5c2d2f9ad85a9c7dc3c04b3139962609c7cf74edb735f34f66ff2b85e3a5d603",
+    "plugins/lets/skills/export-a-refinement-report-as-html/SKILL.md": "29a7e16a2f63ba5204b87e06ea546e5653b55dcaa130de6c1a0a505dc34e2076",
+    "plugins/lets/skills/export-a-refinement-report-as-html/references/html-rendering.md": "1fe7e2e45a330d940aef3e42bfe81f0b82371b2a06df07f59c913680cec1adfb",
+    "plugins/lets/skills/export-a-refinement-report-as-html/references/refinement-report.html": "dadd3425e42cf802fe2ecce773c2b779ad5ceceb81a23117f8935cba604b1d61",
+    "plugins/lets/skills/export-a-review-report-as-html/SKILL.md": "96459d7af772fb9ccd356e915d09cd9ea8b7ee4e0fd9b6079e56b595f4b895e2",
+    "plugins/lets/skills/export-a-review-report-as-html/references/html-rendering.md": "c6d381f079aaa9119bdee4a18920afd7df770629523247e3e95c92a20fc0dff8",
+    "plugins/lets/skills/export-a-review-report-as-html/references/review-report.html": "801894a152e1c5727976623f2cea660c4ee327cb7cd57096f515db2606f06db5",
+    "plugins/lets/skills/refine-a-work-item/SKILL.md": "09f4846bbb4e3f338d9819bc9669addc688676572b8fb48f877505d79345e039",
+    "plugins/lets/skills/refine-a-work-item/references/refinement-artifact.md": "a623be0a8fd7ec666f3dd55c697f7e534ebc840f531ce3d601d876873334f1ef",
+    "plugins/lets/skills/review-pull-requests-against-work-items/SKILL.md": "85b3259cf77ccef63e2047a257a75b6ec53ca230834978c921a20b742dd29bfd",
     "plugins/lets/skills/review-pull-requests-against-work-items/references/progressive-review.md": "4aee2216306c961d7d5c7ff1d6198f5fb3097ed0d25ea0376415a3246fd399c7",
-    "plugins/lets/skills/review-pull-requests-against-work-items/references/review-markdown.md": "177a50021a9f66e19bf5a1773684fc5019ee71b4ac12da5531b6214d682ed11c"
+    "plugins/lets/skills/review-pull-requests-against-work-items/references/review-markdown.md": "80d4c055b4859648094a80d5d5433e5d72961695246a9013cc93bab1e5a27570"
   }
 }

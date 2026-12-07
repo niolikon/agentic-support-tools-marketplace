@@ -8,7 +8,8 @@ LETS uses native file and integration capabilities in Codex and Claude Code. The
 | --- | --- |
 | Refine | A Jira work item, GitHub Issue or GitLab Issue |
 | Review | Bitbucket pull requests and explicitly associated Jira work items |
-| Export | An existing review in the conversation or an authorized Markdown file |
+| Refinement Export | An existing refinement snapshot in the conversation, supplied content or an authorized Markdown file |
+| Review Export | An existing review snapshot in the conversation, supplied content or an authorized Markdown file |
 
 For Refine and Review, the runtime must expose authorized read-only capabilities for the exact resource and provider instance. Refine reads item details, requirements or acceptance criteria, and discussion. Review also uses PR metadata, available revisions, changes, discussion and any eligible focused source context. Missing evidence and review coverage limits are reported in the Markdown. Export uses native file capabilities and requires permission to create the requested HTML file.
 

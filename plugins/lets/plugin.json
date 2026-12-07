@@ -1,5 +1,5 @@
 {
   "name": "lets",
-  "description": "LETS (Lean Engineering Tool Suite). Clarify work items, review pull requests with focused resolutions, and export HTML reports on request.",
-  "version": "0.4.0"
+  "description": "LETS (Lean Engineering Tool Suite). Refine work items with actionable questions, review pull requests with focused resolutions, and export either analysis as HTML on request.",
+  "version": "0.5.0"
 }

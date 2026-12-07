@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title><!-- DOCUMENT_TITLE --> · LETS</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 100%/1.6 system-ui, sans-serif;
+      color: #17243b;
+      background: #f3f6fa;
+      --paper: #fff;
+      --accent: #145b55;
+      --line: #c6d3e2;
+    }
+    body { margin: 0; overflow-wrap: anywhere; }
+    a { color: #084d85; text-decoration-thickness: .09em; text-underline-offset: .15em; }
+    a:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 3px solid #884600; outline-offset: 3px; }
+    :target { scroll-margin-block: 1rem; }
+    summary:target { background: #e7f2fa; }
+    .skip { position: absolute; inset: .5rem auto auto .5rem; transform: translateY(-200%); padding: .5rem; background: var(--paper); }
+    .skip:focus { transform: none; }
+    .masthead { color: white; background: #142b43; border-block-end: .3rem solid #318478; }
+    .wrapper { max-inline-size: 72rem; margin-inline: auto; padding: 1.25rem clamp(1rem, 4vw, 3rem); }
+    .brand { margin: 0; font-weight: 750; letter-spacing: .12em; color: #b6ede2; }
+    h1, h2, h3, h4 { line-height: 1.25; }
+    h1 { font-size: clamp(1.75rem, 4vw, 2.8rem); margin: .35rem 0 .75rem; }
+    h2 { margin-block-start: 0; }
+    nav, section, details { margin-block-end: 1.25rem; padding: clamp(1rem, 3vw, 1.75rem); background: var(--paper); border: 1px solid var(--line); border-radius: .65rem; }
+    nav ul { padding-inline-start: 1.4rem; }
+    summary { cursor: pointer; }
+    summary > :is(h2, h3) { display: inline; }
+    details[open] > summary { margin-block-end: .75rem; }
+    details details { padding: .75rem 1rem; margin-block: .75rem 0; }
+    .print-note { font-size: .9rem; }
+    .resolution, .accepted, .recommendation { padding: .75rem 1rem; margin-block: 1rem; }
+    .resolution, .accepted { border-inline-start: .25rem solid var(--accent); background: #ebf7f3; }
+    .recommendation { border-inline-start: .25rem solid #806232; background: #f8f2e7; }
+    :is(.resolution, .accepted, .recommendation) > :first-child { margin-block-start: 0; }
+    code { font: .9em/1.55 ui-monospace, Consolas, monospace; background: #edf2f8; padding: .1em .2em; }
+    pre { overflow: auto; background: #edf2f8; border: 1px solid var(--line); padding: .75rem 1rem; }
+    pre code { padding: 0; }
+    .table-scroll { overflow: auto; }
+    table { border-collapse: collapse; inline-size: 100%; }
+    th, td { padding: .55rem .7rem; border: 1px solid var(--line); text-align: start; vertical-align: top; }
+    th { background: #edf2f8; }
+    blockquote { margin-inline: 0; padding-inline-start: 1rem; border-inline-start: .2rem solid var(--line); }
+    @media print {
+      :root { background: white; }
+      .skip, .print-note { display: none; }
+      .wrapper { max-inline-size: none; padding-inline: 0; }
+      .masthead, .brand { color: #17243b; background: white; }
+      pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+      .table-scroll { overflow: visible; }
+      h2, h3, h4, summary { break-after: avoid; }
+      details { border-color: #777; }
+      thead { display: table-header-group; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#refinement">Skip to refinement</a>
+  <header class="masthead">
+    <div class="wrapper">
+      <p class="brand">LETS</p>
+      <h1><!-- REFINEMENT_TITLE --></h1>
+    </div>
+  </header>
+  <main class="wrapper" id="refinement" tabindex="-1">
+    <section aria-labelledby="report-summary">
+      <h2 id="report-summary">Refinement summary</h2>
+      <!-- REFINEMENT_SUMMARY -->
+    </section>
+    <nav aria-labelledby="contents">
+      <h2 id="contents">Contents</h2>
+      <!-- REFINEMENT_NAVIGATION -->
+    </nav>
+    <p class="print-note">Before printing, open the sections and entries you want included, then check the print preview.</p>
+    <details id="requirements-and-acceptance-criteria">
+      <summary><h2>Requirements and acceptance criteria</h2></summary>
+      <!-- REQUIREMENTS_AND_ACCEPTANCE_CRITERIA -->
+    </details>
+    <details id="repository-context-and-scope">
+      <summary><h2>Repository context and scope</h2></summary>
+      <!-- REPOSITORY_CONTEXT_AND_SCOPE -->
+    </details>
+    <details id="engineering-assessment">
+      <summary><h2>Engineering assessment</h2></summary>
+      <!-- ENGINEERING_ASSESSMENT -->
+    </details>
+    <details id="questions-and-decisions" open>
+      <summary><h2>Questions and decisions</h2></summary>
+      <!-- QUESTIONS_AND_DECISIONS -->
+    </details>
+    <details id="possible-technical-solutions">
+      <summary><h2>Possible technical solutions</h2></summary>
+      <!-- POSSIBLE_TECHNICAL_SOLUTIONS -->
+    </details>
+    <details id="implementation-plan">
+      <summary><h2>Implementation plan</h2></summary>
+      <!-- IMPLEMENTATION_PLAN -->
+    </details>
+    <details id="verification-plan">
+      <summary><h2>Verification plan</h2></summary>
+      <!-- VERIFICATION_PLAN -->
+    </details>
+    <details id="assumptions">
+      <summary><h2>Assumptions</h2></summary>
+      <!-- ASSUMPTIONS -->
+    </details>
+    <details id="limitations">
+      <summary><h2>Limitations</h2></summary>
+      <!-- LIMITATIONS -->
+    </details>
+    <details id="evidence">
+      <summary><h2>Evidence</h2></summary>
+      <!-- EVIDENCE -->
+    </details>
+    <!-- REFINEMENT_BODY -->
+  </main>
+</body>
+</html>

@@ -14,8 +14,12 @@ Check the HTTPS URL, authorize an existing read-only integration in the active r
 
 ## The review is partial or a copy cannot be saved
 
-Check the limitations in the Markdown for missing pages, patches, revision bindings or analysis gaps, and verify that the bound integration exposes the required read capability. Review keeps verified partial evidence in the conversation. To retain a Markdown copy, use an authorized destination and follow [Artifact Management](../plugins/lets/resources/artifact-management.md).
+Check the limitations in the Markdown for missing pages, patches, revision bindings or analysis gaps, and verify that the bound integration exposes the required read capability. Review preserves verified partial evidence in the complete Markdown and surfaces material limitations in chat. To retain a Markdown copy, use an authorized destination and follow [Artifact Management](../plugins/lets/resources/artifact-management.md).
 
 ## Export cannot create the HTML report
 
-Identify the review to export and use a fresh filename in an authorized destination. If the host denies the write, use an expressly permitted destination. Export preserves the original review and reports any missing output verification.
+Identify the refinement or review snapshot to export and use a fresh filename in an authorized destination. If the host denies the write, use an expressly permitted destination. Export preserves the original snapshot and reports any missing output verification.
+
+## A linked entry or print preview leaves out details
+
+If a fragment link lands in a closed group, open the named section and then its question, solution or finding. Expand every section and nested entry you want before opening print preview and check the preview. The report uses native browser disclosure controls.

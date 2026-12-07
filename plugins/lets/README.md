@@ -4,41 +4,41 @@
 
 LETS (Lean Engineering Tool Suite) helps you turn work items into implementation plans and check whether pull requests deliver the requirements you associate with them. Use it in Codex or Claude Code.
 
-## Capabilities
-
-- **Refine** surfaces ambiguities, missing information and open decisions, then produces a standalone Markdown plan.
-- **Review** traces requirements to the implementation and tests across one or more pull requests and reports findings, coverage, gaps and focused suggested resolutions.
-- **Export** turns an existing review into a standalone HTML report on request.
-
 ## Getting started
 
-Follow [Let's install](../../README.md#lets-install), then open a new session. For Refine or Review, supply the relevant URLs with your invocation and make the required read-only integrations available. For Export, identify an existing review.
-
-| Workflow | Codex | Claude Code |
-| --- | --- | --- |
-| Refine | `$lets:refine-a-work-item` | `/lets:refine-a-work-item` |
-| Review | `$lets:review-pull-requests-against-work-items` | `/lets:review-pull-requests-against-work-items` |
-| Export | `$lets:export-a-review-report-as-html` | `/lets:export-a-review-report-as-html` |
+Follow [Let's install](../../README.md#lets-install), then open a new session. Refine and Review use your authorized read-only integrations. The exporters use an existing analysis.
 
 ## Let's refine
 
-Give the skill one Jira work item, GitHub Issue or GitLab Issue HTTPS URL. Jira links can use either `/browse/PROJECT-123` or `/jira/browse/PROJECT-123`. LETS reads the item, its requirements or acceptance criteria, and the discussion. It identifies ambiguities and missing context and asks targeted questions where your answers can resolve an open decision. You can also authorize read-only inspection of a relevant checkout.
+Clarify requirements, ask meaningful questions and make informed technical decisions.
 
-The result is a standalone Markdown plan in the conversation. It records the requirements, proposed implementation and verification steps, and any open decisions or evidence gaps. You can hand the plan to a developer or save it for later. [Refinement plan format](skills/refine-a-work-item/references/refinement-artifact.md)
+| Skill | Codex | Claude Code |
+| --- | --- | --- |
+| Refine a work item | `$lets:refine-a-work-item` | `/lets:refine-a-work-item` |
+| Export a refinement report as HTML | `$lets:export-a-refinement-report-as-html` | `/lets:export-a-refinement-report-as-html` |
+
+Supply one Jira work item, GitHub Issue or GitLab Issue HTTPS URL. Jira links can use `/browse/PROJECT-123` or `/jira/browse/PROJECT-123`. You can authorize read-only inspection of a specific checkout.
+
+Under the **Meaningful Clarification Principle**, LETS asks one decision per Actionable Question and explains why it matters, what it affects and which realistic options you have. Reply naturally or by ID, for example `Q-001: B`. LETS preserves decisions, assesses technical solutions when useful and reconciles your answers into a standalone implementation and verification plan. [Refinement Markdown format](skills/refine-a-work-item/references/refinement-artifact.md)
 
 ## Let's review
 
-Give the skill a Bitbucket pull request URL and the URL of the Jira work item it implements. For multiple PRs or work items, spell out which PR implements which item. You can review PRs from different repositories in the same session.
+Find issues and suggest focused, practical solutions.
 
-LETS inventories changes and examines them in coherent batches. The standalone Markdown review describes actual coverage and limitations, cites evidence, and suggests focused, practical solutions that preserve correct behavior. Suggested changes and verification steps are for the developer to apply. [Review Markdown format](skills/review-pull-requests-against-work-items/references/review-markdown.md)
+| Skill | Codex | Claude Code |
+| --- | --- | --- |
+| Review pull requests against work items | `$lets:review-pull-requests-against-work-items` | `/lets:review-pull-requests-against-work-items` |
+| Export a review report as HTML | `$lets:export-a-review-report-as-html` | `/lets:export-a-review-report-as-html` |
 
-## Let's export
+Supply Bitbucket PR and Jira work item URLs. For multiple inputs, spell out which PR implements which item. LETS examines changes progressively and presents Actionable Findings with impact, evidence and suggested resolutions. With **Minimal Effective Change**, it favors existing capabilities and focused changes when those meet the requirement. The same principle guides technical options in Refine. [Review Markdown format](skills/review-pull-requests-against-work-items/references/review-markdown.md)
 
-Select Export after you have a review. Use the review in the current conversation, supply it in a message, or point to its saved Markdown file. Choose an authorized output destination. LETS preserves the review's findings, code proposals, suggested checks and limitations in a retained HTML file. The report opens locally in a browser and uses only embedded styling. Export uses the existing review and needs only authorized file access.
+## Conversation, Markdown and HTML
 
-## Local artifacts
+**Focused Conversation, Detailed Reporting** keeps Refine centered on decisions and Review centered on findings. Ask for details by ID, such as `Q-001`, `TS-001` or `F-001`. The complete Markdown holds the supporting scope, evidence, technical assessment and limitations. You can keep a copy in an authorized location for future inspection or export.
 
-Refine and Review return Markdown in the conversation. You can ask to save a copy to an authorized path. Review may use temporary working files to keep track of a large analysis. LETS cleans up the temporary files it created when host permissions and runtime state allow. Export keeps the HTML and its source. [Artifact Management](resources/artifact-management.md)
+Invoke the corresponding exporter for a current or final snapshot, including a refinement that still needs input. Select the conversation analysis, its Markdown file or directly supplied content, and an authorized destination. Each report is a separate local HTML file with an always-visible summary, links and expandable details. Export uses only available information. [Analysis conventions](resources/analysis-output-conventions.md) · [HTML report conventions](resources/html-report-conventions.md)
+
+Temporary working Markdown can preserve details during an iteration. LETS retains requested Markdown and HTML deliverables and cleans up unnecessary authorized temporary files when permissions allow. [Artifact Management](resources/artifact-management.md)
 
 ## Requirements and compatibility
 
