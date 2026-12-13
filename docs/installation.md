@@ -29,7 +29,7 @@ claude plugin marketplace add "${catalogUri}#${catalogRef}" --scope user --json
 claude plugin install lets@niolikon-agentic-support-tools --scope user --json
 ~~~
 
-Open a new session. Check the plugin version and confirm the four native selectors for your LETS snapshot are available (Refine, Review and both HTML exporters in 0.5.1). Both clients keep using the selected ref when you refresh a pinned registration. To change versions, follow [the snapshot replacement procedure](#update-or-roll-back-a-pinned-or-local-installation).
+Open a new session. Check the plugin version and confirm the four native selectors for your LETS snapshot are available (Refine, Review and both HTML exporters). Both clients keep using the selected ref when you refresh a pinned registration. To change versions, follow [the snapshot replacement procedure](#update-or-roll-back-a-pinned-or-local-installation).
 
 ## Install from a local snapshot
 

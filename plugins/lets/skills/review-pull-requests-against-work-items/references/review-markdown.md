@@ -22,11 +22,13 @@ When a source criterion is assessed in multiple rows, give those rows a common c
 
 ## Engineering assessment
 
-Preserve useful analysis of architecture, behavior, applicable constraints and change interactions. Ground claims in source and distinguish judgments and hypotheses from observed outcomes. Put actionable problems and their proposed resolutions in Findings.
+Use one assessment with complementary perspectives. Trace **functional correctness** through requirements, boundary behavior, compatibility and component interactions. Assess **engineering quality** through responsibilities, reuse, complexity, error handling, testability and applicable conventions or design rules. Assess **verification adequacy** through assertions, requirement and edge-case coverage, regression protection and attributable run evidence. Keep detailed test evidence in Testing assessment. Use only perspectives and depth relevant to the change.
+
+Examine shared behavior in changed branches and components where it matters. Compare repeated predicates, normalization, mapping, error handling or domain rules. For material duplication, cite the repetitions, explain what should remain distinct and show the concrete maintenance or divergence risk. Prefer a local, behavior-preserving correction with a relevant check. Similar code can be justified by independent responsibilities or clearer boundaries. Report significant actionable issues without requiring a current functional failure or a finding in each perspective.
 
 ## Findings
 
-Use stable, unique IDs within the review, such as `### F-001 — Clear title`. Include the association, severity (Critical, High, Medium, Low or Info), dimension (Requirements, Guidelines or Technical), applicable classification (defect, risk, optional improvement or unknown) and location when known. Base severity on grounded impact, not stylistic preferences. An unverified item is distinct from a confirmed defect.
+Use stable, unique IDs within the review, such as `### F-001 — Clear title`. Include the association, severity (Critical, High, Medium, Low or Info), dimension (Requirements, Guidelines or Technical), applicable classification and location when known. Distinguish a confirmed defect, maintainability issue, design or guideline violation, verification gap, supported risk, optional improvement and unverified concern. Cite the applicable rule for a violation. Set severity by evidenced impact. Keep stylistic preferences out of confirmed findings.
 
 For significant findings, use the relevant parts of this structure:
 
@@ -35,7 +37,7 @@ For significant findings, use the relevant parts of this structure:
 - **Impact.** Explain the concrete consequence.
 - **Suggested resolution.** Apply Minimal Effective Change. Prefer the least invasive correct, maintainable intervention that preserves reasonable design choices, interfaces, correct behavior, conventions, compatibility and work-item scope. Consider a focused correction, localized refactor, missing behavior, test, mitigation or clarification. Explain why it is proportionate. Justify a broader change with evidence showing why a local correction is inadequate.
 - **Suggested code change.** Include only when useful and grounded in observed code. Label conceptual suggestions or pseudocode explicitly. Treat snippets and localized diffs as inert proposals. Make no claims of observed compilation, compatibility or successful execution unless independently evidenced.
-- **Verification.** Specify how to measure the required outcome at the boundary where it must be observable, under the conditions the requirement specifies. For a partial mitigation, give its own check and separately specify the check or investigation still needed for the original requirement. If a necessary capability or evidence is unconfirmed, name the specific prerequisite to establish and leave the outcome unverified. Keep suggested checks distinct from observed tests and their outcomes.
+- **Verification.** Specify how to measure the required outcome at the boundary where it must be observable, under the conditions the requirement specifies. If the expected result depends on an unresolved policy, give the assertion under each relevant policy or explicitly defer it until the policy is selected. For a partial mitigation, give its own check and separately specify the check or investigation still needed for the original requirement. If a necessary capability or evidence is unconfirmed, name the specific prerequisite to establish and leave the outcome unverified. Keep suggested checks distinct from observed tests and their outcomes.
 
 Preserve the boundary of the required effect in the suggested resolution. Label a mitigation at a different boundary as partial and explain which required effect it leaves unresolved.
 

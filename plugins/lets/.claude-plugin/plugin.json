@@ -1,7 +1,7 @@
 {
   "name": "lets",
   "description": "LETS (Lean Engineering Tool Suite). Refine work items with actionable questions, review pull requests with focused resolutions, and export either analysis as HTML on request.",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "displayName": "LETS",
   "author": {
     "name": "niolikon"

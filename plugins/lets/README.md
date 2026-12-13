@@ -17,7 +17,7 @@ Clarify requirements, ask meaningful questions and make informed technical decis
 | Refine a work item | `$lets:refine-a-work-item` | `/lets:refine-a-work-item` |
 | Export a refinement report as HTML | `$lets:export-a-refinement-report-as-html` | `/lets:export-a-refinement-report-as-html` |
 
-Supply one Jira work item, GitHub Issue or GitLab Issue HTTPS URL. Jira links can use `/browse/PROJECT-123` or `/jira/browse/PROJECT-123`. You can authorize read-only inspection of a specific checkout.
+Supply one Jira work item, GitHub Issue or GitLab Issue HTTPS URL. Jira links can use `/browse/PROJECT-123` or `/jira/browse/PROJECT-123`. Refine can produce a standalone issue-based plan when the work item supplies enough context and consequential decisions are resolved. You can authorize read-only inspection of a specific checkout for a more precise plan.
 
 Under the **Meaningful Clarification Principle**, LETS asks one decision per Actionable Question and explains why it matters, what it affects and which realistic options you have. Reply naturally or by ID, for example `Q-001: B`. LETS preserves decisions, assesses technical solutions when useful and reconciles your answers into a standalone implementation and verification plan. [Refinement Markdown format](skills/refine-a-work-item/references/refinement-artifact.md)
 
@@ -30,7 +30,7 @@ Find issues and suggest focused, practical solutions.
 | Review pull requests against work items | `$lets:review-pull-requests-against-work-items` | `/lets:review-pull-requests-against-work-items` |
 | Export a review report as HTML | `$lets:export-a-review-report-as-html` | `/lets:export-a-review-report-as-html` |
 
-Supply Bitbucket PR and Jira work item URLs. For multiple inputs, spell out which PR implements which item. LETS examines changes progressively and presents Actionable Findings with impact, evidence and suggested resolutions. With **Minimal Effective Change**, it favors existing capabilities and focused changes when those meet the requirement. The same principle guides technical options in Refine. [Review Markdown format](skills/review-pull-requests-against-work-items/references/review-markdown.md)
+Supply Bitbucket PR and Jira work item URLs. For multiple inputs, spell out which PR implements which item. LETS assesses correctness, engineering quality and verification together. It examines large changes in focused groups when the integration supports scoped reads. Actionable Findings explain the evidence and impact and propose a focused resolution. The complete Markdown records material gaps and which conclusions they limit. [Review Markdown format](skills/review-pull-requests-against-work-items/references/review-markdown.md)
 
 ## Conversation, Markdown and HTML
 

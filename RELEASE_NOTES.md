@@ -1,5 +1,12 @@
 # Release notes
 
+## lets 0.6.0
+
+- Review assesses functional correctness, engineering quality and verification adequacy together. It can report concrete maintainability issues with a focused resolution and verification.
+- Refine can produce a standalone issue-based plan when a checkout is unavailable and the work item provides sufficient evidence. Consequential decisions still require resolution.
+- Refine and Review use bounded authorized fallbacks. Review can acquire large or cross-repository changes progressively and reports which conclusions remain unverified.
+- Artifact creation selects an authorized native operation with enforced create-only behavior and reports when the host lacks one.
+
 ## lets 0.5.1
 
 - Review recovers missing Bitbucket pull request revision IDs through a focused metadata read when the provider supports it.

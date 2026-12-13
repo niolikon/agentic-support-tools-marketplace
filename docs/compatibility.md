@@ -11,6 +11,6 @@ LETS uses native file and integration capabilities in Codex and Claude Code. The
 | Refinement Export | An existing refinement snapshot in the conversation, supplied content or an authorized Markdown file |
 | Review Export | An existing review snapshot in the conversation, supplied content or an authorized Markdown file |
 
-For Refine and Review, the runtime must expose authorized read-only capabilities for the exact resource and provider instance. Refine reads item details, requirements or acceptance criteria, and discussion. Review also uses PR metadata, available revisions, changes, discussion and any eligible focused source context. Missing evidence and review coverage limits are reported in the Markdown. Export uses native file capabilities and requires permission to create the requested HTML file.
+For Refine and Review, the runtime must expose authorized read-only capabilities for the exact resource and provider instance. Refine reads item details, requirements or acceptance criteria, and discussion. Review also uses PR metadata, available revisions, changes, discussion and any eligible focused source context. Missing evidence and review coverage limits are reported in the Markdown. Saving Markdown or exporting HTML requires an authorized native file operation that refuses to overwrite an existing destination.
 
 [Resource identity](../plugins/lets/resources/resource-identity.md) · [Read-only acquisition](../plugins/lets/resources/mcp-capability.md)

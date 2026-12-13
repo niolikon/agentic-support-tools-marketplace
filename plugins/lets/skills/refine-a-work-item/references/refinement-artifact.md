@@ -16,7 +16,7 @@ Give each derived requirement a local ID (R1, R2) and cite a verified source pas
 
 ## Repository context and scope
 
-Give the observed checkout, branch or detached state, full commit SHA, relevant staged/unstaged/untracked state and changes to preserve when accessible and material. Cite relevant code, behavior, documentation and constraints by observed path and line or snapshot. For a relevant locally modified input, identify the pertinent delta or content fingerprint if safe to observe. Label reported baselines separately. Identify intended and excluded components, boundaries and preservation requirements. If no local context is available, make the proposed scope and confidence conditional where needed.
+Give the observed checkout, branch or detached state, full commit SHA, relevant staged/unstaged/untracked state and changes to preserve when accessible and material. Cite relevant code, behavior, documentation and constraints by observed path and line or snapshot. For a relevant locally modified input, identify the pertinent delta or content fingerprint if safe to observe. Label reported baselines separately. Identify intended and excluded components, boundaries and preservation requirements. In an issue-based plan, say what was established from the work item, describe unobserved components conceptually and identify the focused discovery steps the implementer should perform. Keep implementation details conditional where they depend on that discovery.
 
 ## Engineering assessment
 
@@ -80,9 +80,11 @@ Give each assumption, its basis and authority, any required confirmation, and th
 
 State unavailable evidence, checks not performed, permission or capability limits and their effects. Identify the minimum prerequisite to resume where applicable.
 
-- **READY** requires defensible identity, material scope and applicable baseline, decisions resolved or legitimately deferred with explicit conditions, and observable criteria with planned checks. Preserve nonblocking limitations.
+- **READY** requires defensible identity and material scope, decisions resolved or legitimately deferred with explicit conditions, and observable criteria with planned checks. A verified work item and other authoritative inputs can establish a sufficient issue-based planning baseline. A missing or declined optional checkout, unknown file names and ordinary implementation discovery can remain explicit, nonblocking limits.
 - **NEEDS_INPUT** applies when a human decision prevents reliable plan finalization. A deferred blocker remains unresolved. Advice and the existence of unused alternatives do not determine readiness.
 - **BLOCKED** applies when invalid input, unverified identity, denied or unattributable material evidence, missing resources or another independent prerequisite prevents a defensible assessment. Preserve any valid partial evidence and outstanding human decisions. A user answer cannot replace identity verification.
+
+Before making a question blocking, name the specific decision or prerequisite, the activity it gates and why authorized evidence or an implementation discovery step cannot resolve it in time. Where the missing evidence would only make the plan more specific, keep it in Limitations and continue. When a consequential decision remains genuinely open, ask an atomic Actionable Question and preserve the usable parts of the plan.
 
 No state grants implementation authority. Plain Markdown is the complete exchange format.
 
