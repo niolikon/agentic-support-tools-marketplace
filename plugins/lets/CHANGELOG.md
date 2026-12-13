@@ -1,5 +1,10 @@
 # LETS changelog
 
+## 0.5.1
+
+- Review recovers missing Bitbucket pull request revision IDs through a focused metadata read when the provider supports it.
+- Review distinguishes the source head, destination tip, diff base and merge base. It reports whether the patch is bound to an exact or inferred revision pair and keeps findings from unbound patches scoped to the pull request.
+
 ## 0.5.0
 
 - Refine uses atomic Actionable Questions, stable decision and solution IDs, and a standalone plan reconciled with accepted decisions.

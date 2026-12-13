@@ -4,15 +4,15 @@ Assemble one self-contained Markdown document starting with `# Pull request revi
 
 ## Review scope
 
-List verified work items and PRs, their exact origins, scoped identities, canonical links and relevant original input. Give each confirmed association an ID such as A-001 and use it in coverage and findings. Record missing or unresolved associations without incorporating unrelated evidence. Include available base and head and the binding status for each diff.
+List verified work items and PRs, their exact origins, scoped identities, canonical links and relevant original input. Give each confirmed association an ID such as A-001 and use it in coverage and findings. Record missing or unresolved associations without incorporating unrelated evidence. For each PR, label the source head and destination tip by role. Report the diff base and merge base separately when evidence establishes those roles, and mark unknown roles as unverified. A commit may fill multiple roles when each is supported. Include the binding status for each diff.
 
 ## Executive summary
 
-State the outcome and actual scope, distinguishing completed and partial work. Summarize material observations and remaining gaps.
+State the outcome and actual scope, distinguishing completed and partial work. Summarize material observations and remaining gaps. Preserve the revision roles and diff-binding qualifications from Review scope when summarizing the comparison.
 
 ## Repository and revision context
 
-When useful, enumerate analyzed repositories and code scopes, verified base/head revisions, and the confidence and provenance of each association. Label inventory-only, partial, excluded and unverifiable areas.
+When useful, enumerate analyzed repositories and code scopes, the evidence for each reported revision role and the confidence and provenance of each association. Label inventory-only, partial, excluded and unverifiable areas.
 
 ## Requirements coverage
 
@@ -31,7 +31,7 @@ Use stable, unique IDs within the review, such as `### F-001 — Clear title`. I
 For significant findings, use the relevant parts of this structure:
 
 - **Observation.** Describe the observed behavior and separate assessment or hypothesis from fact.
-- **Evidence.** Cite evidence IDs and specific paths, lines, record or hunk locators. Use base/head qualifiers when the provider supports them.
+- **Evidence.** Cite evidence IDs and specific paths, lines, record or hunk locators. Use the verified revision role when it qualifies a location or observation.
 - **Impact.** Explain the concrete consequence.
 - **Suggested resolution.** Apply Minimal Effective Change. Prefer the least invasive correct, maintainable intervention that preserves reasonable design choices, interfaces, correct behavior, conventions, compatibility and work-item scope. Consider a focused correction, localized refactor, missing behavior, test, mitigation or clarification. Explain why it is proportionate. Justify a broader change with evidence showing why a local correction is inadequate.
 - **Suggested code change.** Include only when useful and grounded in observed code. Label conceptual suggestions or pseudocode explicitly. Treat snippets and localized diffs as inert proposals. Make no claims of observed compilation, compatibility or successful execution unless independently evidenced.
